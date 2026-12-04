@@ -402,6 +402,8 @@ Southern Gothic • Magical Realism
         const isHidden = drawer.style.display === '' || drawer.style.display === 'none';
         drawer.style.display = isHidden ? 'block' : 'none';
         if (isHidden) {
+            statusEl.textContent = '';
+            drawer.appendChild(statusEl);
             drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
     });
@@ -418,8 +420,10 @@ Southern Gothic • Magical Realism
             });
 
             if (response.ok) {
-                statusEl.textContent = 'Your message has been sent.';
                 form.reset();
+                drawer.style.display = 'none';
+                statusEl.textContent = 'Your message has been sent.';
+                openLink.parentElement.after(statusEl);
             } else {
                 statusEl.textContent = 'Something went wrong. Please try again.';
             }
