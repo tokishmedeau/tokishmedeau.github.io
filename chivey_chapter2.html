@@ -76,40 +76,62 @@ body{
 main{
     max-width:900px;
     margin:auto;
-    padding:60px 25px 100px;
+    padding: 20px 25px 100px;
 }
 
-h1{
-    text-align:center;
-    font-size:54px;
-    margin-bottom:8px;
+h1 {
+    text-align: center;
+    font-size: 46px;
+    line-height: 1.15;
+    margin: 0 0 4px;
+    letter-spacing: 1px;
 }
 
-.chapter-title{
-
-    text-align:center;
-    font-size:30px;
-    letter-spacing:2px;
-    color:#555;
-
-    margin-bottom:12px;
-
+.chapter-title {
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 1px;
+    color: #555;
+    margin: 0 0 4px;
 }
 
-.subtitle{
-    text-align:center;
-    color:#666;
-    font-size:22px;
-    margin-bottom:40px;
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 19px;
+    margin: 0 0 28px;
 }
 
+.epigraph {
+    width: max-content;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: 4%;
+    margin-bottom: 42px;
+    font-style: italic;
+    color: #444;
+}
+
+.epigraph p {
+    text-indent: 0;
+    text-align: left;
+    margin: 0 0 0.2em;
+}
+
+.epigraph-author {
+    margin-top: 10px;
+    text-align: right;
+    font-style: italic;
+    font-size: 0.9em;
+}
+ 
 p {
     font-size: 18px;
     line-height: 1.6;
     text-align: justify;
     hyphens: auto;
     margin-top: 0;
-    margin-bottom: 1.1em;
+    margin-bottom: 0.5em;
     text-indent: 0;
     text-wrap: pretty;
 }
@@ -122,16 +144,13 @@ p {
   font-style: italic;
 }
 
-.scene-break {
-    text-indent: 0;
-    margin-top: 1.5em;
-    margin-bottom: 1.5em;
-    font-style: italic;
+.scene-block {
+    margin-top: 2.2em;
 }
 
-.scene-break + p {
-    text-indent: 0;
-}
+.scene-block > p:first-child {
+    text-indent: 0.8em;
+}  
 
 .embedded-story {
   padding-left: 2em;
@@ -149,11 +168,11 @@ p {
   margin-bottom: 0;
 }
 
-.back{
-    display:inline-block;
-    margin-bottom:40px;
-    text-decoration:none;
-    color:#444;
+.back {
+    display: inline-block;
+    margin-bottom: 28px;
+    text-decoration: none;
+    color: #444;
 }
 
 .back:hover{
@@ -206,8 +225,51 @@ footer{
 
 }
 
-</style>
+@media (max-width: 600px) {
+    main {
+        padding: 16px 20px 70px;
+    }
 
+    .back {
+        margin-bottom: 24px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .chapter-title {
+        font-size: 22px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-bottom: 22px;
+    }
+
+    .epigraph {
+        width: auto;
+        max-width: none;
+        margin-left: 5%;
+        margin-right: 0;
+        margin-bottom: 32px;
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .epigraph p {
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .epigraph-author {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+}  
+
+</style>
+  
 </head>
 
 <body>
