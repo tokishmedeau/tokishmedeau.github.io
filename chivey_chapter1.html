@@ -184,42 +184,43 @@ p {
     margin-top:120px;
     margin-bottom:100px;
     padding-top:40px;
-
     border-top:1px solid #ddd;
-
     width:100%;
-
     display:flex;
     justify-content:space-between;
     align-items:center;
+    gap: 16px;
 
 }
 
-.chapter-nav{
-
-    display:inline-block;
-
-    color:#444;
-    text-decoration:none;
-
-    font-size:20px;
-
+.chapter-nav {
+  
+    color: #444;
+    text-decoration: none;
+    font-size: clamp(14px, 3.5vw, 20px);
+    min-width: 0;
 }
 
 .chapter-nav:hover{
-
+  
     color:#000;
     text-decoration:underline;
 
 }
 
+.chapter-nav:first-child {
+    flex-shrink: 0;
+}
+
+.chapter-nav:last-child {
+    text-align: right;
+}  
+
 footer{
 
     margin-top:140px;
     padding-top:40px;
-
     border-top:1px solid #ddd;
-
     text-align:center;
     color:#777;
 
