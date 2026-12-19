@@ -189,18 +189,15 @@ p {
     display:flex;
     justify-content:space-between;
     align-items:center;
-    gap: 24px;
+    gap: 16px;
 
 }
 
-.chapter-nav{
-
-    display:inline-block;
-    color:#444;
-    text-decoration:none;
-    font-size:20px;
-    white-space: nowrap;
-
+.chapter-nav {
+    color: #444;
+    text-decoration: none;
+    font-size: clamp(14px, 3.5vw, 20px);
+    min-width: 0;
 }
 
 .chapter-nav:hover{
@@ -209,6 +206,14 @@ p {
     text-decoration:underline;
 
 }
+
+.chapter-nav:first-child {
+    flex-shrink: 0;
+}
+
+.chapter-nav:last-child {
+    text-align: right;
+}  
 
 footer{
 
